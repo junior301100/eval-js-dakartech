@@ -21,6 +21,9 @@ function afficher_liste() {
             afficher_liste()
         })
         li.appendChild(bouton_supprimer)
+        if (tache.terminee === true) {
+            li.style.textDecoration = "line-through"
+        }
 
         let bouton_terminee = document.createElement("button")
         bouton_terminee.textContent = "Terminee"
