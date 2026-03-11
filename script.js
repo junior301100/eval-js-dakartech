@@ -14,6 +14,11 @@ function afficher_liste() {
 
     liste.innerHTML = ""
 
+    let nb_en_cours = taches.filter(function(tache) {
+        return tache.terminee === false
+    })
+    compteur.textContent = nb_en_cours.length + " tâche(s) en cours"
+
     taches.forEach(function(tache, index) {
         if (filtres === "en_cours" && tache.terminee === true) return
         if (filtres === "terminees" && tache.terminee === false) return
