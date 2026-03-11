@@ -7,19 +7,29 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form id="formulaire">
-        <input type="text" id="ma_tache" placeholder="veuillez saisir votre tache a faire ">
-        <button type="submit">ajouter</button>
-    </form>
-    <p id="erreur"></p>
-    <div id="boutton">
-        <button type="button" id="toutes">Toutes</button>
-        <button type="button" id="en_cours">En cours</button>
-        <button type="button" id="terminees">Terminees</button>
+
+    <div id="contenu">
+        <h1>My To-Do List</h1>
+
+        <form id="formulaire">
+            <input type="text" id="ma_tache" placeholder="veuillez saisir votre tache a faire ">
+            <button type="submit">ajouter</button>
+        </form>
+
+        <p id="erreur"></p>
+
+        <div id="boutton">
+            <button type="button" id="toutes">Toutes</button>
+            <button type="button" id="en_cours">En cours</button>
+            <button type="button" id="terminees">Terminees</button>
+        </div>
+
+        <p id="compteur"></p>
+
+        <ul id="liste"></ul>
+
     </div>
-    <p id="compteur"></p>
-    <h2>Mes taches</h2>
-    <ul id="liste"></ul>
+
     <script src="script.js"></script>
 </body>
 </html>

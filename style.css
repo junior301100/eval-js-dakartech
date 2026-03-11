@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+#contenu{
+    text-align: center;
+    width: 500px;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+h1{
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    border: 1px solid #ddd;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}  
+
+.bouton_supprimer {
+    background-color: red;
+    margin-left: 5px;
+}
+
+.bouton_terminee {
+    background-color: green;
+    margin-left: 5px;
+}
+
+#toutes {
+    background-color: yellow;
+}
+
+#en_cours {
+    background-color: orange;
+}
+
+#terminees {
+    background-color: green;
+}
